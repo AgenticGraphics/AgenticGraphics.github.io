@@ -134,7 +134,9 @@ h2 { font-size: clamp(36px, 3.6vw, 50px); letter-spacing: -1.6px; line-height: 1
 .speaker h3 { font-size: 23px; line-height: 1.25; letter-spacing: -.5px; }
 h3 a:hover { color: var(--accent); }
 .affiliation { color: var(--muted); font-size: 15px; line-height: 1.5; margin-top: 4px; }
-.speaker-role { display: inline-block; margin-bottom: 8px; padding: 3px 9px; border: 1px solid var(--accent); border-radius: 3px; color: var(--accent); font-family: var(--mono); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+.speaker-roles { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.speaker-role { display: inline-block; padding: 3px 9px; border: 1px solid var(--blue); border-radius: 3px; color: var(--blue); font-family: var(--mono); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+.speaker-role-panel { border-color: var(--accent); color: var(--accent); }
 .panel-guest { display: block; margin-top: 10px; }
 .speaker-bio { color: #4a505a; font-size: 16px; line-height: 1.75; margin-top: 14px; }
 
