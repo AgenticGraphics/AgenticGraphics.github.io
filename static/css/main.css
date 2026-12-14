@@ -116,6 +116,8 @@ h2 { font-size: clamp(36px, 3.6vw, 50px); letter-spacing: -1.6px; line-height: 1
 .talk-title { color: var(--ink); font-size: 15px; font-style: italic; line-height: 1.45; }
 .talk-toggle { flex: none; color: var(--accent); font-family: var(--mono); font-size: 12px; letter-spacing: .8px; text-transform: uppercase; white-space: nowrap; }
 .talk-toggle::after { content: " +"; }
+.slides-link { display: block; width: fit-content; margin-top: 4px; color: var(--accent); font-family: var(--mono); font-size: 12px; letter-spacing: .8px; text-transform: uppercase; text-decoration: none; }
+.slides-link:hover, .slides-link:focus-visible { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
 .talk-details[open] .talk-toggle::after { content: " \2212"; }
 .talk-details summary:hover .talk-toggle, .talk-details summary:focus-visible .talk-toggle { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
 .talk-abstract { margin-top: 12px; padding-left: 14px; border-left: 2px solid var(--accent); color: var(--muted); font-size: 15px; line-height: 1.7; }
